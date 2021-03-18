@@ -6,7 +6,7 @@
 ## Äpi eesmärk
 * Arendada matemaatilist mõtlemist mänguliselt ning kaasahaaraval viisil
 * Võimaldab aega veeta praktiliselt 
-* Ülesanded ei tohiks olla väga ajakulukad
+   * Ülesanded ei tohiks olla väga ajakulukad
 
 ## Sisu
 Milline on vanusegrupp, ehk matemaatika raskusaste?
