@@ -35,5 +35,12 @@ Milline on vanusegrupp, ehk matemaatika raskusaste?
       * Ja noored ei oska nagunii väga hästi inglise keelt
 
 ## Mida app teeb?
-* 
+* Tehted
+   * Liitmine
+   * Lahutamine
+   * Korrutamine
+   * Jagamine
+   * Astendamine 
+
+
 
