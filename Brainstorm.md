@@ -34,4 +34,6 @@ Milline on vanusegrupp, ehk matemaatika raskusaste?
    * On olemas lahendusi põhiliselt vanematele klassidele
       * Ja noored ei oska nagunii väga hästi inglise keelt
 
+## Mida app teeb?
+* 
 
