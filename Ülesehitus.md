@@ -26,4 +26,4 @@ Olulisemad meetodid:
 * onClick(View v) - nt nupule "klõpsates" kuulari kaudu käivitab edasised käsklused (nt järgmisesse vaatesse liikumiseks meetodi)
 * openInfo(), openExerciseMenu() jt - käivitavad valitud järgmise vaate "tegevuse"
 * backToLastPage() - naaseb eelnevasse vaatesse
-..lisaks teised sarnase otstarbega meetodid
+* lisaks teised sarnase otstarbega meetodid
