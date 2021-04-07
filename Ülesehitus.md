@@ -5,7 +5,7 @@
   * Subtract (genereerib suvalise lahutamise)
   * Multiply (genereerib suvalise korrutamise)
   * Divide (genereerib suvalise jagamise)
-  * Exponentiate (genereerib suvalise astendamise)
+  * Exponentiate (genereerib suvalise astendamise - sh ruut või kuup)
   * Random (genereerib taustal suvalise tehte, kasutus sama nagu iga teise tehte puhul)
   * EquationTest (tehteklasside testimiseks)
 
