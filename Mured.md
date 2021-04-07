@@ -1,1 +1,1 @@
-Peamiseks puuduseks projekti juures oli ajapuudus. Teatud osa planeeritud arendusest jäi sel korral pooleli, kuid võimalusel jätkame nende edasiarendusega kursuse teise projekti raames.
+Peamiseks puuduseks projekti juures oli ajapuudus. Teatud osa planeeritud arendusest jäi sel korral pooleli, kuid võimalusel jätkame kindlasti nende edasiarendusega kursuse teise rühmatöö raames.
