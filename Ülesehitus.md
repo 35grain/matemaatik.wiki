@@ -1,0 +1,29 @@
+# Klassijaotus
+## Tehted:
+* Equation (tehete ülemklass)
+  * Add (genereerib suvalise liitmise)
+  * Subtract (genereerib suvalise lahutamise)
+  * Multiply (genereerib suvalise korrutamise)
+  * Divide (genereerib suvalise jagamise)
+  * Exponentiate (genereerib suvalise astendamise)
+  * Random (genereerib taustal suvalise tehte, kasutus sama nagu iga teise tehte puhul)
+  * EquationTest (tehteklasside testimiseks)
+
+Iga tehte klassi puhul on kasutusel järgnevad olulisemad meetodid:
+* generateVars(int upperLimit, int lowerLimit) - kutsutakse välja klassi konstruktoris ning genereerib tehteks sobivad tegurid etteantud vahemikus
+* getSolution() - tagastab eelnevalt genereeritud tegurite põhjal tehte õige vastuse
+* toString() - tagastab tehte inimloetaval kujul sõnena (nt "8 ÷ 4")
+
+## Androidi rakenduse "tegevused":
+* MainActivity (kuvatakse esimesena rakenduse käivitamisel, kuvab viitasid tehete menüüsse ja rakenduse teabe vaatesse)
+* InfoActivity (kuvab rakenduse kohta teavet)
+* ExerciseMenuActivity (kuvab saadaval olevad tehted)
+* ExerciseActivity (kuvab genereeritud tehteid ja koordineerib sisestatud vastuse õigsuse kontrolliga seotud tegevusi)
+* FinishedExerciseActivity (kuvab harjutussessiooni lõpus saavutatud tulemusi)
+
+Olulisemad meetodid:
+* onCreate(Bundle savedInstanceState) - käivitub vaate sisse laadimisel ja pannakse paika stiilis määratud paigutus ja käitumine
+* onClick(View v) - nt nupule "klõpsates" kuulari kaudu käivitab edasised käsklused (nt järgmisesse vaatesse liikumiseks meetodi)
+* openInfo(), openExerciseMenu() jt - käivitavad valitud järgmise vaate "tegevuse"
+* backToLastPage() - naaseb eelnevasse vaatesse
+..lisaks teised sarnase otstarbega meetodid
