@@ -1,5 +1,5 @@
 # Klassijaotus
-## Tehted:
+## Tehted (kasutavad olulisel määral juhuslikkust):
 * Equation (tehete ülemklass)
   * Add (genereerib suvalise liitmise)
   * Subtract (genereerib suvalise lahutamise)
