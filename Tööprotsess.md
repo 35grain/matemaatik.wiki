@@ -1,5 +1,5 @@
 1. Rühmakaaslase leidmine
-2. Brainstorm õige idee leidmiseks (lõppvalikus oli veel 2-3 teist varianti)
+2. _Brainstorm_ õige idee leidmiseks (lõppvalikus oli veel 2-3 teist varianti)
 3. Kasutajaliidese/UI kavandamine ja arendamine paralleelselt (tehete loogika osaga sai alustada juba varakult)
 
 Tööjaotusest täpsemalt saab lugeda [meeskonna](https://github.com/35grain/matemaatik/wiki/Meeskond) sektsiooni alt.
