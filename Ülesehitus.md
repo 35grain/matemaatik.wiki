@@ -15,7 +15,7 @@ Iga tehte klassi puhul on kasutusel järgnevad olulisemad meetodid:
 * toString() - tagastab tehte inimloetaval kujul sõnena (nt "8 ÷ 4")
 
 ## Androidi rakenduse "tegevused":
-* MainActivity (kuvatakse esimesena rakenduse käivitamisel, kuvab viitasid tehete menüüsse ja rakenduse teabe vaatesse)
+* MainActivity (kuvatakse esimesena rakenduse käivitamisel, kuvab viitasid tehete menüüsse ja rakenduse Info vaatesse)
 * InfoActivity (kuvab rakenduse kohta teavet)
 * ExerciseMenuActivity (kuvab saadaval olevad tehted)
 * ExerciseActivity (kuvab genereeritud tehteid ja koordineerib sisestatud vastuse õigsuse kontrolliga seotud tegevusi)
