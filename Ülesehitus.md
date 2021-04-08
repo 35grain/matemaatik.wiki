@@ -19,7 +19,7 @@ Iga tehte klassi puhul on kasutusel järgnevad olulisemad meetodid:
 * InfoActivity (kuvab rakenduse kohta teavet)
 * ExerciseMenuActivity (kuvab saadaval olevad tehted)
 * ExerciseActivity (kuvab genereeritud tehteid ja koordineerib sisestatud vastuse õigsuse kontrolliga seotud tegevusi ning arvutab ja kuvab skoori)
-* FinishedExerciseActivity (kuvab harjutussessiooni lõpus saavutatud tulemusi)
+* ExerciseScoreActivity (kuvab harjutussessiooni lõpus saavutatud tulemusi)
 
 Olulisemad meetodid:
 * onCreate(Bundle savedInstanceState) - käivitub vaate sisse laadimisel ja pannakse paika stiilis määratud paigutus ja käitumine
