@@ -8,4 +8,4 @@
 * Vale vastuse korral näitab õiget vastust
 * Harjutusest väljumine jätab pausile/salvestab tehtu
 * Lehtede vahetamise animatsioonid
-
+* Tablet vaates on osa layout valesti kuvatud
