@@ -1,4 +1,3 @@
-* Activitid võtta kokku
 * Harjutusest väljumine annab hoiatuse
 * Harjutuse ajal tagasi minemine väljub harjutusest
 * Ülesannetel on näha mitmes oled
