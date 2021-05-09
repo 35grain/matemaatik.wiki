@@ -1,15 +1,15 @@
-* BUG Harjutuse ajal tagasi minemine väljub harjutusest
-* BUG Tablet vaates on osa layout valesti kuvatud
+* ~~BUG Harjutuse ajal tagasi minemine väljub harjutusest~~
+* ~~BUG Tablet vaates on osa layout valesti kuvatud~~
 
 
 ***
 
 * Ülejäänud tehete töösse rakendamine (hetkel on vaid liitmine kasutatav)
-* Harjutusest väljumine annab hoiatuse, kohe väljuda ei saa
+* ~~Harjutusest väljumine annab hoiatuse, kohe väljuda ei saa~~
 * Ülesannetel on näha mitmes oled
 * Normaalne punktisüsteem
 * Tulemuste ajaloo / edetabeli salvestamine
-* Vale vastuse korral näitab õiget vastust
+* ~~Vale vastuse korral näitab õiget vastust~~
 
 ***
 
