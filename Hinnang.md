@@ -4,7 +4,6 @@ Mis läks hästi:
 
 Edasiarendused:
 * ülejäänud tehete töösse rakendamine (hetkel on vaid liitmine kasutatav);
-* vastavalt sessiooni tulemusele tabava _meme_'i kuvamine;
 * tulemuste ajaloo / edetabeli salvestamine;
 * vastavalt tulemuste ajaloole raskusastme rakendamine;
 * sätete vaate loomine (nt raskusastme ja tehete arvu määramiseks);
