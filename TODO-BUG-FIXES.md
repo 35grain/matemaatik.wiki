@@ -4,11 +4,11 @@
 
 ***
 
-* Ülejäänud tehete töösse rakendamine (hetkel on vaid liitmine kasutatav)
+* ~~Ülejäänud tehete töösse rakendamine (hetkel on vaid liitmine kasutatav)~~
 * ~~Harjutusest väljumine annab hoiatuse, kohe väljuda ei saa~~
-* Ülesannetel on näha mitmes oled
-* Normaalne punktisüsteem
-* Tulemuste ajaloo / edetabeli salvestamine
+* ~~Ülesannetel on näha mitmes oled~~
+* ~~Normaalne punktisüsteem~~
+* ~~Tulemuste ajaloo / edetabeli salvestamine~~
 * ~~Vale vastuse korral näitab õiget vastust~~
 
 ***
