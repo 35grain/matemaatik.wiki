@@ -25,9 +25,10 @@ Olulisemad meetodid:
 * onCreate(Bundle savedInstanceState) - käivitub vaate sisse laadimisel ja pannakse paika stiilis määratud paigutus ja käitumine
 * onClick(View v) - nt nupule "klõpsates" kuulari kaudu käivitab edasised käsklused (nt järgmisesse vaatesse liikumiseks meetodi)
 * openInfo(), openExerciseMenu() jt - käivitavad valitud järgmise vaate "tegevuse"
+* onBackPressed() - tegevused "tagasi" nupule vajutades
 * backToLastPage() - naaseb eelnevasse vaatesse
 * setSingleEvent(Gridlayout exerciseGrid) - tuvastab gridlayoutis vajutatud viidet ülesandele
 * validateAnswer() - tuvastab kasutaja sisendi õigsuse või olemasolu ning tagastab vastava tõeväärtuse
 * checkAnswer(int userAnswer) - validateAnswer() abil tuvastab sisendi õigsuse ning kontrollib kas vastus on õige
-* nextExercise(boolean rightAnswer) - meetodi checkAnswer() abil kontrollib sisendi õigsust ning vastavalt sellele lisab/lahutab skoori, vahetab ülesannet või lõpetab ülesande
+* nextExercise() - meetodi checkAnswer() abil kontrollib sisendi õigsust ning vastavalt sellele lisab/lahutab skoori, vahetab ülesannet või lõpetab ülesande
 * lisaks teised sarnase otstarbega meetodid
