@@ -16,7 +16,7 @@
 * Sätete vaate loomine (nt raskusastme ja tehete arvu määramiseks)
 * Vastavalt tulemuste ajaloole raskusastme rakendamine
 * Elude süsteem, nt tohib teha kuni 3 viga 
-* Vastates läheb nupp kas roheliseks või punaseks väikseks ajaks
+* ~~Vastates läheb nupp kas roheliseks või punaseks väikseks ajaks~~
 * Harjutusest väljumine jätab pausile/salvestab tehtu
 
 ***
