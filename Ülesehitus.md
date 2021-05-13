@@ -20,6 +20,7 @@ Iga tehte klassi puhul on kasutusel järgnevad olulisemad meetodid:
 * ExerciseMenuActivity (kuvab saadaval olevad tehted)
 * ExerciseActivity (kuvab genereeritud tehteid ja koordineerib sisestatud vastuse õigsuse kontrolliga seotud tegevusi ning arvutab ja kuvab skoori)
 * ExerciseScoreActivity (kuvab harjutussessiooni lõpus saavutatud tulemusi)
+* ExerciseSettingsActivity (kuvab tehete seaded - raskusaste jms)
 
 Olulisemad meetodid:
 * onCreate(Bundle savedInstanceState) - käivitub vaate sisse laadimisel ja pannakse paika stiilis määratud paigutus ja käitumine
@@ -32,4 +33,7 @@ Olulisemad meetodid:
 * checkAnswer(int userAnswer) - validateAnswer() abil tuvastab sisendi õigsuse ning kontrollib kas vastus on õige
 * nextExercise() - meetodi checkAnswer() abil kontrollib sisendi õigsust ning vastavalt sellele lisab/lahutab skoori, vahetab ülesannet või lõpetab ülesande
 * scoreSaving(boolean saveScore, SharedPreferences sp, int score) - salvestab uue parima tulemuse
+* difficultyUpperLower(int level) - annab tehte tarvis vastavad tegurite piirid
+* typeOfExercise(String userClickedInMenu, int upperLimit, int lowerLimit) - annab vastavalt valikule tehte
+* onProgressChanged(SeekBar seekBar, int progress, boolean fromUser) - meetod tehete arvu ja raskuse määramiseks
 * lisaks teised sarnase otstarbega meetodid
