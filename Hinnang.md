@@ -15,7 +15,6 @@ Mis läks hästi:
 * esimene täielik versioon valmis.
 
 Edasiarendused:
-* sätete vaate loomine (nt raskusastme ja tehete arvu määramiseks)
 * vastavalt tulemuste ajaloole raskusastme rakendamine
 * klaviatuur on automaatselt ees harjutusse sisenedes
 * ja palju muud põnevat ;)
